@@ -1,0 +1,1 @@
+{"name":"daily search","steps":[{"action":"goto","url":"https://example.com"},{"action":"type","selector":"#q","value":"{{query}}"},{"action":"click","text":"Search"},{"action":"assert_text","text":"Results"}],"teach_tokens":4200,"variables":["query"]}
